@@ -1,0 +1,30 @@
+li {
+    color: purple;
+    list-style: none;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+ul {
+    display: flex;
+    gap: 44px;
+
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+}
+
+.links {
+    position: relative;
+    right: -480px;
+}
